@@ -71,3 +71,46 @@ print(d)
 e=bool(age)  #bool(anything)-->true,bool(noting)-->false
 print(e)
 print(type(e))"""
+
+
+
+
+#typecasting float-->int->complex->bool
+height=5.6
+print(type(height))
+b=int(height)
+print(b)
+print(type(b))
+c=complex(b)
+print(c)
+print(type(c))
+d=bool(c)
+print(d)
+print(type(d))
+
+#typecasting bool-->int->float->complex
+a=10
+b=5
+c=a>b
+print(c)
+print(type(c))
+d=float(c)
+print(d)
+print(type(d))
+e=complex(d)
+print(e)
+print(type(e))
+
+#typecasting complex-->int->float->bool
+r=22+23j
+print(type(r))
+s=(int(r.real))
+print(s)
+print(type(s))
+c=float(s)
+print(c)
+print(type(c))
+d=bool(c)
+print(d)
+print(type(d))
+
